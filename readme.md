@@ -1,4 +1,4 @@
-# 🐱 Dispenser Inteligente de Petiscos para Gatos
+# Dispenser Inteligente de Petiscos para Gatos :3
 
 Sistema automatizado de dispenser de petiscos para gatos utilizando **visão computacional com YOLO**, um **Arduino Nano**, uma **ponte H L298N** e um **motor DC**.
 
@@ -6,7 +6,7 @@ O sistema utiliza uma câmera para detectar a presença de um gato em tempo real
 
 ---
 
-# 📌 Visão geral do projeto
+# Visão geral do projeto
 
 O projeto é dividido em duas partes principais:
 
@@ -45,7 +45,7 @@ Componentes:
 
 ---
 
-# ⚙️ Arquitetura do sistema
+# Arquitetura do sistema
 
 O funcionamento geral segue o fluxo:
 
@@ -75,9 +75,7 @@ O funcionamento geral segue o fluxo:
 
 ---
 
-# 🧰 Materiais necessários
-
-## Hardware
+# Materiais necessários
 
 | Componente | Quantidade |
 |------------|------------|
@@ -89,19 +87,11 @@ O funcionamento geral segue o fluxo:
 | Cabos jumper | diversos |
 | Protoboard (opcional) | 1 |
 
----
-
-# 🔌 Montagem elétrica
-
-## Arduino Nano → L298N
-
 | Arduino Nano | L298N |
 |---|---|
 | D2 | IN1 |
 | D3 | IN2 |
 | GND | GND |
-
----
 
 ## L298N → Motor DC
 
@@ -110,8 +100,6 @@ Conectar os terminais do motor nas saídas:
 ```
 OUT1 ---- Motor DC ---- OUT2
 ```
-
----
 
 ## Alimentação
 
@@ -143,7 +131,7 @@ Arduino GND
 
 ---
 
-# 💻 Instalação do software
+# Instalação do software
 
 ## Requisitos
 
@@ -154,7 +142,7 @@ Arduino GND
 
 ---
 
-# 🐍 Configuração do ambiente Python
+# Configuração do ambiente Python
 
 Crie um ambiente virtual:
 
@@ -186,7 +174,7 @@ pip install ultralytics opencv-python pyserial
 
 ---
 
-# 🤖 Modelo YOLO
+# Modelo YOLO
 
 O projeto utiliza o modelo:
 
@@ -210,7 +198,7 @@ O programa verifica continuamente se essa classe aparece na imagem capturada pel
 
 ---
 
-# 📷 Funcionamento da detecção
+# Funcionamento da detecção
 
 A cada frame capturado:
 
@@ -239,7 +227,7 @@ arduino.write(b'1')
 
 ---
 
-# ⏱️ Sistema de controle de alimentação
+# Sistema de controle de alimentação
 
 Para evitar que o gato receba comida infinitamente enquanto permanece na frente da câmera, existem dois controles.
 
@@ -281,7 +269,7 @@ COOLDOWN = 60
 
 ---
 
-# 🔄 Funcionamento do Arduino
+# Funcionamento do Arduino
 
 O Arduino recebe comandos pela porta serial.
 
@@ -295,7 +283,7 @@ ele inicia a sequência de movimentação do motor.
 
 ---
 
-# ⚙️ Controle da ponte H L298N
+# Controle da ponte H L298N
 
 A ponte H controla o sentido do motor utilizando dois pinos:
 
@@ -333,7 +321,7 @@ IN2 = HIGH;
 
 ---
 
-# 🔁 Sequência de liberação
+# Sequência de liberação
 
 Ao receber o comando:
 
@@ -367,7 +355,7 @@ Essa movimentação permite:
 
 ---
 
-# 🖥️ Configuração da porta serial
+# Configuração da porta serial
 
 No código Python existe:
 
@@ -419,7 +407,7 @@ arduino = serial.Serial("COM3",9600)
 
 ---
 
-# ▶️ Executando o projeto
+# Executando o projeto
 
 ## 1. Fazer upload do código Arduino
 
@@ -474,7 +462,7 @@ O motor será acionado.
 
 ---
 
-# 🛠️ Ajustes do sistema
+# Ajustes do sistema
 
 ## Tempo que o motor gira para frente
 
@@ -514,7 +502,7 @@ const unsigned long PAUSA = 3000;
 
 ---
 
-# 🐛 Problemas comuns
+# Problemas comuns
 
 ## Arduino não conecta
 
@@ -572,7 +560,7 @@ Modelos maiores possuem maior precisão, porém exigem mais processamento.
 
 ---
 
-# 📁 Estrutura do projeto
+# Estrutura do projeto
 
 ```
 dispenser-gatos/
@@ -591,7 +579,7 @@ dispenser-gatos/
 
 ---
 
-# 🚀 Melhorias futuras
+# Melhorias futuras
 
 Possíveis melhorias:
 
