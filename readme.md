@@ -45,6 +45,12 @@ Componentes:
 
 ---
 
+# Link para vídeo do projeto
+
+https://drive.google.com/file/d/11PFb8ClTG0bmlXuPCHjB8q7h_Qoc6re-/view?usp=drive_link
+
+---
+
 # Arquitetura do sistema
 
 O funcionamento geral segue o fluxo:
